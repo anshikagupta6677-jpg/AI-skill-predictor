@@ -1,0 +1,4 @@
+date,student_name,marks,accuracy,time_taken,attempts,difficulty_level,topic_coverage,consistency_score,predicted_skill
+2026-06-05 10:00:00,Rahul,85,88,25,1,Hard,90,85,Advanced
+2026-06-05 10:05:00,Anjali,65,70,40,3,Medium,70,65,Intermediate
+2026-06-05 10:10:00,Amit,45,50,60,5,Easy,40,45,Beginner
